@@ -1,0 +1,31 @@
+{
+  "version": "1.14.4",
+  "notes": "### Fixes and improvements\n\n- website UI and UX polish goes live (previous commit message had no type, so no release); ship refuses untyped messages, promote warns when nothing would deploy (adfa8fb)\n\n**Full changelog:** https://github.com/KIMGITO/denso/compare/v1.14.3...v1.14.4",
+  "pub_date": "2026-12-04T18:40:10.833Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS2RTZ1NOQzgyN0tzbm9UTUJlaXdVckFnSCsxQVUxUHVqb29Vd1ViS0RubVlsUTNRWTNIUGIydjVLenpLN0tmbStjamNWbVZUeGIvS1FQOERQKzNjNFYyZWJSeTh1SHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA5NDIwCWZpbGU6RGVuc29fMS4xNC40X3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjE0LjQKZFUrc0JUYzBCbzVRVTRxaWo0T2xoVFJNK2hsUUVmeTZDSU1MNWI0elkzdXFEQlZsdGZPWnlxclE2bjdaV1VJcWVEVFpWVHZJL0FEb0ZyN01xcTIvQXc9PQo=",
+      "url": "https://github.com/KIMGITO/denso-release/releases/download/v1.14.4/Denso-1.14.4-windows-x64-setup.msi"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS2RTZ1NOQzgyN0tzbm9UTUJlaXdVckFnSCsxQVUxUHVqb29Vd1ViS0RubVlsUTNRWTNIUGIydjVLenpLN0tmbStjamNWbVZUeGIvS1FQOERQKzNjNFYyZWJSeTh1SHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA5NDIwCWZpbGU6RGVuc29fMS4xNC40X3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjE0LjQKZFUrc0JUYzBCbzVRVTRxaWo0T2xoVFJNK2hsUUVmeTZDSU1MNWI0elkzdXFEQlZsdGZPWnlxclE2bjdaV1VJcWVEVFpWVHZJL0FEb0ZyN01xcTIvQXc9PQo=",
+      "url": "https://github.com/KIMGITO/denso-release/releases/download/v1.14.4/Denso-1.14.4-windows-x64-setup.msi"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS2RTZ1NOQzgyN1BWS0hLZHZEQm44MWN3OUdHRVFjV3NDd2hXbGtidFR6elM4dm5oclRSVXRVWnpLQm9NQkZxLzN3cGEreityc2c3V0M3bkJPUWN2TmhsRDkxWDVaeEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA5MzM5CWZpbGU6RGVuc29fMS4xNC40X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS4xNC40Ck1JN0ZQVWZiOTczc3A0ZnlIczkzZUp6WXVsbkxBcEFYbEpmRlpxb0VPN0lBeTFBTUZVQzFGMThSdVJQamVjTyswVEduRG42Q0wwbk5CQlVTVmdYVkN3PT0K",
+      "url": "https://github.com/KIMGITO/denso-release/releases/download/v1.14.4/Denso-1.14.4-linux-x86_64.AppImage"
+    },
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS2RTZ1NOQzgyN1BWS0hLZHZEQm44MWN3OUdHRVFjV3NDd2hXbGtidFR6elM4dm5oclRSVXRVWnpLQm9NQkZxLzN3cGEreityc2c3V0M3bkJPUWN2TmhsRDkxWDVaeEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA5MzM5CWZpbGU6RGVuc29fMS4xNC40X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS4xNC40Ck1JN0ZQVWZiOTczc3A0ZnlIczkzZUp6WXVsbkxBcEFYbEpmRlpxb0VPN0lBeTFBTUZVQzFGMThSdVJQamVjTyswVEduRG42Q0wwbk5CQlVTVmdYVkN3PT0K",
+      "url": "https://github.com/KIMGITO/denso-release/releases/download/v1.14.4/Denso-1.14.4-linux-x86_64.AppImage"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS2RTZ1NOQzgyN0RXMGwvVXRLdWI5V1lFeFd2Qi9WeVNDMFVBNE5WSjIwck42RWF1L3kzNEM3K1lGU0Y4Z2pLK2xnWmMwWkJuMldQajBjaFBSWWVkblhsNWN6TjRpWUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA5MzM5CWZpbGU6RGVuc29fMS4xNC40X2FtZDY0LmRlYgl2ZXJzaW9uOjEuMTQuNAp4cjcycWJ5dEdqRjB0THc1WHl3WGVXcCtDSkw5d0JVMEJPN1FwalgzOHo1cFVIbHdFWG1rUXZON1NuclJqU0x0UlRYZ3JzUGZ5bFg1V3VnU25DamRDUT09Cg==",
+      "url": "https://github.com/KIMGITO/denso-release/releases/download/v1.14.4/Denso-1.14.4-linux-amd64.deb"
+    }
+  },
+  "android": {
+    "url": "https://github.com/KIMGITO/denso-release/releases/download/v1.14.4/Denso-1.14.4-android.apk",
+    "sha256": "ddb8d605592b9e7e26a619f56a7bbf2f63fbbbba68cde5163b07282e4b70eeb0"
+  }
+}
